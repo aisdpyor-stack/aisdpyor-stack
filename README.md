@@ -4,10 +4,10 @@ I work on projects at the intersection of physics, machine learning, and scienti
 
 ## Selected research projects
 
-### [Equivariant CNNs on MNIST](https://github.com/aisdpyor-stack/equivariant-cnn-mnist)
-A team project studying rotation generalization and orientation-sensitive digit recognition using ordinary and C4-equivariant CNNs.
+### [Equivariant Neural Networks: MNIST and Galaxy Classification](https://github.com/aisdpyor-stack/equivariant-cnn-mnist)
+A collaborative project combining controlled handwritten-digit benchmarks with a teammate-led application of equivariant neural networks to galaxy classification.
 
-**My contribution:** ordinary/C4 CNN comparisons across upright and rotation-augmented training, per-epoch learning curves and checkpoints, a group-restriction experiment on 6/9 ambiguity, and technical/presentation materials.
+**My contribution:** led MNIST ordinary/C4 CNN comparisons, learning curves/checkpoints and 6/9 group-restriction analysis; also contributed ideas in discussions of the teammate-led galaxy-classification application.
 
 [Code and results](https://github.com/aisdpyor-stack/equivariant-cnn-mnist) · [Contribution evidence](https://github.com/aisdpyor-stack/equivariant-cnn-mnist/blob/master/CONTRIBUTIONS.md)
 
