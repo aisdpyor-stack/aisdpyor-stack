@@ -4,6 +4,11 @@ I work on projects at the intersection of physics, machine learning, and scienti
 
 ## Selected research projects
 
+### [Symmetry-Adapted Neural Networks for the Yang–Baxter Equation](https://github.com/aisdpyor-stack/ybe-symmetry-nn) *(In progress)*
+M.Sc. thesis project at the University of Amsterdam exploring how symmetry-adapted bases (inspired by equivariant neural networks) can simplify neural solvers for the Yang–Baxter Equation (YBE).
+
+**Current direction:** Decomposing group-invariant R-matrices into an invariant basis (R = Σ aᵢ Bᵢ) so an MLP predicts only the basis coefficients rather than all n² entries, reducing dimensionality compared to full-matrix baselines (arXiv:2304.07247). Planned stages: reproduce the baseline MLP, benchmark on low-dimensional SU(N)-invariant systems against known analytical solutions, and extend to higher-dimensional and quantum-group-invariant cases.
+
 ### [Equivariant Neural Networks: MNIST and Galaxy Classification](https://github.com/aisdpyor-stack/equivariant-cnn-mnist)
 A University of Amsterdam team project combining representation-theoretic foundations, controlled handwritten-digit benchmarks, and galaxy-morphology classification.
 
