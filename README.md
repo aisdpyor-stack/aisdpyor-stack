@@ -2,6 +2,9 @@
 
 I work on projects at the intersection of physics, machine learning, and scientific image analysis, with a particular interest in symmetry-aware neural networks.
 
+> **Personal website:** [**me.zhouyu16228057.win**](https://me.zhouyu16228057.win/) ([中文](https://me.zhouyu16228057.win/zh) · [CV](https://me.zhouyu16228057.win/cv))  
+> More about my background across theoretical physics and ML, notes on learning and building with AI, and a small interactive C4 symmetry toy.
+
 ## Selected research projects
 
 ### [Symmetry-Adapted Neural Networks for the Yang–Baxter Equation](https://github.com/aisdpyor-stack/ybe-symmetry-nn) *(In progress)*
